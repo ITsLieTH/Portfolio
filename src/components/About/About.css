@@ -35,7 +35,7 @@
 
   color: var(--color-text);
 
-  font-size: clamp(3.8rem, 8vw, 7.5rem);
+  font-size: clamp(2.6rem, 5.5vw, 4.8rem);
   font-weight: 700;
 
   letter-spacing: -0.065em;
@@ -116,8 +116,8 @@
 
   box-shadow: var(--glass-shadow);
 
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: blur(24px) saturate(115%);
+  -webkit-backdrop-filter: blur(24px) saturate(115%);
 
   transition:
     background 0.3s ease,
@@ -215,8 +215,8 @@
 
   box-shadow: var(--glass-shadow);
 
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: blur(24px) saturate(115%);
+  -webkit-backdrop-filter: blur(24px) saturate(115%);
 
   overflow: hidden;
 
@@ -360,7 +360,7 @@
   }
 
   .about-title {
-    font-size: clamp(3.2rem, 15vw, 5rem);
+    font-size: clamp(2.2rem, 11vw, 3.2rem);
   }
 
   .about-description {

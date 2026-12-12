@@ -44,7 +44,7 @@
   flex-direction: column;
   gap: 0.28em;
   color: rgba(255, 255, 255, 0.96);
-  font-size: clamp(4rem, 8vw, 7.6rem);
+  font-size: clamp(2.8rem, 5.5vw, 5rem);
   font-weight: 700;
   letter-spacing: -0.055em;
   line-height: 0.92;
@@ -151,7 +151,7 @@
 .pj-project-heading h2 {
   margin: 0;
   color: rgba(255, 255, 255, 0.99);
-  font-size: clamp(3.5rem, 7vw, 6.7rem);
+  font-size: clamp(2.4rem, 5vw, 4.2rem);
   font-weight: 650;
   letter-spacing: -0.045em;
   line-height: 1.02;
@@ -273,8 +273,8 @@
   border: 1px solid var(--glass-border);
   border-radius: 1rem;
   box-shadow: var(--glass-shadow);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: blur(24px) saturate(115%);
+  -webkit-backdrop-filter: blur(24px) saturate(115%);
   transition:
     background 0.35s ease,
     border-color 0.35s ease,
@@ -589,8 +589,8 @@
   border: 1px solid var(--glass-border);
   border-radius: 1rem;
   box-shadow: var(--glass-shadow);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: blur(24px) saturate(115%);
+  -webkit-backdrop-filter: blur(24px) saturate(115%);
   overflow: hidden;
   transition:
     background 0.35s ease,
@@ -842,11 +842,11 @@
   }
 
   .pj-title {
-    font-size: clamp(3.4rem, 14vw, 5.5rem);
+    font-size: clamp(2.4rem, 10vw, 3.4rem);
   }
 
   .pj-project-heading h2 {
-    font-size: clamp(3rem, 12vw, 5rem);
+    font-size: clamp(2.2rem, 10vw, 3rem);
   }
 
   .pj-project-description {

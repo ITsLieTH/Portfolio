@@ -17,10 +17,13 @@ const SKILLS = [
     icon: Code2,
     items: [
       "JavaScript",
+      "TypeScript",
       "React",
       "Python",
       "Node.js",
+      "Express",
       "SQL",
+      "PostgreSQL",
       "HTML",
       "CSS",
     ],

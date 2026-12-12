@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ArrowUpRight, ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import { staggerContainer, fadeUpItem } from "../../animations";
 import uiUxImage from "../../assets/Graphic Design/Graphics Section-01.webp";
 import brandImage from "../../assets/Graphic Design/Graphics Section-02.webp";
@@ -85,17 +85,6 @@ function GraphicDesign() {
           </p>
         </div>
 
-        <a
-          className="gd-behance"
-          href="#"
-          aria-disabled="true"
-          tabIndex={-1}
-          onClick={(event) => event.preventDefault()}
-        >
-          Explore on Behance
-          <ArrowUpRight size={17} aria-hidden="true" />
-          <span className="gd-coming-soon">COMING SOON</span>
-        </a>
       </motion.header>
 
       <motion.article className="gd-feature" variants={fadeUpItem}>

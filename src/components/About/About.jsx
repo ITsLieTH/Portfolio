@@ -3,7 +3,7 @@ import { staggerContainer, fadeUpItem } from "../../animations";
 import myPhoto from "../../assets/Personal pictures/Me1.jpeg";
 import "./About.css";
 
-function About({ onNavigate }) {
+function About() {
   return (
     <motion.section
       className="about"
@@ -78,14 +78,10 @@ function About({ onNavigate }) {
       <motion.div className="about-cta" variants={fadeUpItem}>
         <p>Want to build something together?</p>
 
-        <button
-          type="button"
-          className="about-cta-link"
-          onClick={() => onNavigate("Contact")}
-        >
+        <a className="about-cta-link" href="#contact">
           <span>Get in touch</span>
           <span aria-hidden="true">→</span>
-        </button>
+        </a>
       </motion.div>
     </motion.section>
   );

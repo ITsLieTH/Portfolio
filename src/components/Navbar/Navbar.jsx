@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { hrefFor } from "../../sections";
 import "./Navbar.css";
 
 const NAV_ITEMS = [
@@ -10,7 +11,7 @@ const NAV_ITEMS = [
   "Contact",
 ];
 
-function Navbar({ active, onNavigate }) {
+function Navbar({ active }) {
   return (
     <motion.nav
       className="navbar"
@@ -32,14 +33,10 @@ function Navbar({ active, onNavigate }) {
         animate={{ opacity: 1, x: 0 }}
         transition={{ duration: 0.6, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
       >
-        <button
-          type="button"
-          className="navbar-brand"
-          onClick={() => onNavigate("Home")}
-        >
+        <a href={hrefFor("Home")} className="navbar-brand">
           <span className="navbar-name">LAITH</span>
           <span className="navbar-role">DEVELOPER / DESIGNER</span>
-        </button>
+        </a>
       </motion.div>
 
       {/* CENTER — SECTIONS (row 2 on phones) */}
@@ -59,10 +56,9 @@ function Navbar({ active, onNavigate }) {
                 ease: [0.22, 1, 0.36, 1],
               }}
             >
-              <button
-                type="button"
+              <a
+                href={hrefFor(item)}
                 className={`navbar-link ${isActive ? "active" : ""}`}
-                onClick={() => onNavigate(item)}
                 aria-current={isActive ? "page" : undefined}
               >
                 <span className="navbar-number">
@@ -70,7 +66,7 @@ function Navbar({ active, onNavigate }) {
                 </span>
 
                 <span className="navbar-label">{item}</span>
-              </button>
+              </a>
             </motion.div>
           );
         })}

@@ -316,7 +316,7 @@ function Projects() {
     >
       <motion.div className="pj-intro" variants={fadeUpItem}>
         <div className="pj-label">
-          <span>03</span>
+          <span>04</span>
           <span>PROJECTS</span>
         </div>
 
