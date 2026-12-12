@@ -21,8 +21,8 @@
 
   background: rgba(8, 8, 8, 0.88);
 
-  backdrop-filter: blur(24px) saturate(115%);
   -webkit-backdrop-filter: blur(24px) saturate(115%);
+  backdrop-filter: blur(24px) saturate(115%);
 
   box-shadow:
     0 18px 50px rgba(0, 0, 0, 0.28),

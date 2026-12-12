@@ -273,8 +273,8 @@
   border: 1px solid var(--glass-border);
   border-radius: 1rem;
   box-shadow: var(--glass-shadow);
-  backdrop-filter: blur(24px) saturate(115%);
   -webkit-backdrop-filter: blur(24px) saturate(115%);
+  backdrop-filter: blur(24px) saturate(115%);
   transition:
     background 0.35s ease,
     border-color 0.35s ease,
@@ -353,8 +353,8 @@
   background: rgba(5, 5, 5, 0.4);
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 0.55rem;
-  backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
 }
 
 .pj-stage-index span {
@@ -398,8 +398,8 @@
   color: rgba(255, 255, 255, 0.68);
   cursor: pointer;
   outline: none;
-  backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
   transition:
     background 0.25s ease,
     border-color 0.25s ease,
@@ -589,8 +589,8 @@
   border: 1px solid var(--glass-border);
   border-radius: 1rem;
   box-shadow: var(--glass-shadow);
-  backdrop-filter: blur(24px) saturate(115%);
   -webkit-backdrop-filter: blur(24px) saturate(115%);
+  backdrop-filter: blur(24px) saturate(115%);
   overflow: hidden;
   transition:
     background 0.35s ease,

@@ -116,8 +116,8 @@
 
   box-shadow: var(--glass-shadow);
 
-  backdrop-filter: blur(24px) saturate(115%);
   -webkit-backdrop-filter: blur(24px) saturate(115%);
+  backdrop-filter: blur(24px) saturate(115%);
 
   transition:
     background 0.3s ease,
@@ -215,8 +215,8 @@
 
   box-shadow: var(--glass-shadow);
 
-  backdrop-filter: blur(24px) saturate(115%);
   -webkit-backdrop-filter: blur(24px) saturate(115%);
+  backdrop-filter: blur(24px) saturate(115%);
 
   overflow: hidden;
 
