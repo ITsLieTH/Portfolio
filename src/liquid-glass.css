@@ -1,0 +1,47 @@
+/* =========================================================
+   LIQUID GLASS (loaded last, so it wins over component CSS)
+   ========================================================= */
+
+/* Big hero-style cards use the shared liquid-glass fill and edges */
+.hero-card,
+.hero-photo,
+.gd-feature-info {
+  background: var(--glass-bg);
+  border-color: var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+/* Chromium only: add light refraction through the SVG filter in App.jsx.
+   Safari and Firefox skip this block and keep the plain blur/saturate glass.
+   -webkit- stays first so the build keeps both properties. */
+@supports (backdrop-filter: url(#liquid-glass)) and (not (-webkit-hyphens: none)) and (not (-moz-appearance: none)) {
+  .hero-card,
+  .hero-photo,
+  .gd-feature-info,
+  .about-photo,
+  .about-detail,
+  .contact-message,
+  .contact-form-card,
+  .pj-stage,
+  .pj-details,
+  .social-links {
+    -webkit-backdrop-filter: url(#liquid-glass) blur(10px) saturate(180%) brightness(1.1);
+    backdrop-filter: url(#liquid-glass) blur(10px) saturate(180%) brightness(1.1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce), (prefers-reduced-transparency: reduce) {
+  .hero-card,
+  .hero-photo,
+  .gd-feature-info,
+  .about-photo,
+  .about-detail,
+  .contact-message,
+  .contact-form-card,
+  .pj-stage,
+  .pj-details,
+  .social-links {
+    -webkit-backdrop-filter: blur(16px) saturate(180%) brightness(1.1);
+    backdrop-filter: blur(16px) saturate(180%) brightness(1.1);
+  }
+}
