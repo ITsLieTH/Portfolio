@@ -26,7 +26,7 @@
     inset 0 1px 0 rgba(255, 255, 255, 0.025);
 
   /* Shared Hero-style glass system */
-  --glass-bg: rgba(255, 255, 255, 0.045);
+  --glass-bg: rgba(255, 255, 255, 0.06);
   --glass-bg-hover: rgba(255, 255, 255, 0.05);
 
   --glass-border: rgba(255, 255, 255, 0.10);
@@ -35,8 +35,6 @@
   --glass-shadow:
     0 25px 70px rgba(0, 0, 0, 0.45),
     inset 0 1px 0 rgba(255, 255, 255, 0.04);
-
-  --glass-blur: blur(24px) saturate(115%);
 
   /* Shared light button color */
   --btn-light: #ffffff;
@@ -124,10 +122,40 @@ a {
   display: flex;
   min-height: 100vh;
   position: relative;
+  isolation: isolate;
+}
+
+/* Stars live on their own layer behind all content */
+.app-layout > .ambient {
+  z-index: 0;
+}
+
+/* Section switch: short CSS-only entrance. It leaves no inline
+   opacity/transform on parents, so backdrop-filter on cards keeps working. */
+.page-enter {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  animation: page-enter 0.22s ease-out;
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-enter {
+    animation: none;
+  }
 }
 
 /* Top padding clears the fixed navbar at every width */
 .app-main {
+  position: relative;
+  z-index: 1;
   flex: 1;
   min-width: 0;
   display: flex;
@@ -155,7 +183,7 @@ a {
 
 @media (max-width: 1000px) {
   .app-main {
-    padding: 9.5rem 2rem 2.5rem;
+    padding: 11rem 2rem 2.5rem;
   }
 }
 
@@ -165,7 +193,7 @@ a {
   }
 
   .app-main {
-    padding: 12rem 1rem 2rem;
+    padding: 12.5rem 1rem 2rem;
   }
 }
 

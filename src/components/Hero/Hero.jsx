@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 
 import "./Hero.css";
 import myPhoto from "../../assets/Personal pictures/Me4.png";
+import { hrefFor } from "../../sections";
 import SocialLinks from "../SocialLinks/SocialLinks";
 
 function LiveClock() {
@@ -27,7 +28,7 @@ function LiveClock() {
   return <span className="hero-clock">{formatted} · Ramallah Time</span>;
 }
 
-function Hero({ onNavigate }) {
+function Hero() {
   return (
     <section className="hero">
       {/* =========================
@@ -55,7 +56,6 @@ function Hero({ onNavigate }) {
 
           <p className="hero-fullname">KHALDOUN ABU ARRAH</p>
 
-          <span className="hero-date">06 · APR · 2004</span>
         </div>
 
         {/* Professional identity */}
@@ -89,17 +89,14 @@ function Hero({ onNavigate }) {
         {/* Actions */}
 
         <div className="hero-actions">
-          <button className="hero-link" onClick={() => onNavigate("Projects")}>
+          <a className="hero-link" href={hrefFor("Projects")}>
             <span>View Projects</span>
             <span className="hero-link-arrow">↗</span>
-          </button>
+          </a>
 
-          <button
-            className="hero-about-link"
-            onClick={() => onNavigate("About")}
-          >
+          <a className="hero-about-link" href={hrefFor("About")}>
             About Me
-          </button>
+          </a>
         </div>
 
         {/* Social links (tablet and phone only, inside the card) */}

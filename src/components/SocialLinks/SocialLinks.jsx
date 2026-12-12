@@ -2,11 +2,11 @@ import { FaFacebook, FaInstagram, FaWhatsapp, FaLinkedin, FaGithub } from 'react
 import './SocialLinks.css'
 
 const LINKS = [
+  { Icon: FaLinkedin, href: 'https://www.linkedin.com/in/laith-abu-arrah/', label: 'LinkedIn' },
+  { Icon: FaGithub, href: 'https://github.com/ITsLieTH', label: 'GitHub' },
   { Icon: FaFacebook, href: 'https://www.facebook.com/lieth.khaldoun', label: 'Facebook' },
   { Icon: FaInstagram, href: 'https://www.instagram.com/itslieth/', label: 'Instagram' },
   { Icon: FaWhatsapp, href: 'https://wa.me/972569376251', label: 'WhatsApp' },
-  { Icon: FaLinkedin, href: 'https://www.linkedin.com/in/laith-abu-arrah/', label: 'LinkedIn' },
-  { Icon: FaGithub, href: 'https://github.com/ITsLieTH', label: 'GitHub' },
 ]
 
 function SocialLinks() {
